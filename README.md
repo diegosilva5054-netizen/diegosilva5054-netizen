@@ -1,5 +1,3 @@
-
-
 <div align="center">
   <a href="https://www.linkedin.com/in/diego-silvas" target="_blank">
     <img alt="LinkedIn" height="40" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
