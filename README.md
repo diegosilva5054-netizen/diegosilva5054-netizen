@@ -30,7 +30,7 @@ Gosto de transformar dados em informações relevantes que auxiliem na análise 
 
 ### 📊 Dados & BI | SQL • Power BI • Python
 
-![Visitantes](https://komarev.com/ghpvc/?username=SEU-USUARIO&label=Visitantes&color=2ea043&style=flat)
+![Visitantes](https://komarev.com/ghpvc/?username=diegosilva5054-netizen&label=Visitantes&color=2ea043&style=flat)
 
 </div>
 
@@ -76,10 +76,10 @@ Gosto de transformar dados em informações relevantes que auxiliem na análise 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=github_dark&hide_border=false&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=github_dark&langs_count=6" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?usernamediegosilva5054-netizen&show_icons=true&theme=github_dark&hide_border=false&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegosilva5054-netizen&layout=compact&theme=github_dark&langs_count=6" />
 
-<img src="https://streak-stats.demolab.com/?user=SEU-USUARIO&theme=github-dark-blue&hide_border=false" />
+<img src="https://streak-stats.demolab.com/?user=diegosilva5054-netizen&theme=github-dark-blue&hide_border=false" />
 
 </div>
 
@@ -89,7 +89,7 @@ Gosto de transformar dados em informações relevantes que auxiliem na análise 
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=SEU-USUARIO&theme=onedark&no-frame=false&no-bg=false&margin-w=8&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=diegosilva5054-netizen&theme=onedark&no-frame=false&no-bg=false&margin-w=8&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -99,7 +99,7 @@ Gosto de transformar dados em informações relevantes que auxiliem na análise 
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SEU-USUARIO&theme=react-dark&hide_border=true&area=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=diegosilva5054-netizen&theme=react-dark&hide_border=true&area=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 </div>
 
@@ -109,8 +109,8 @@ Gosto de transformar dados em informações relevantes que auxiliem na análise 
 
 <div align="center">
 
-[![Projeto 1](https://github-readme-stats.vercel.app/api/pin/?username=SEU-USUARIO&repo=NOME-DO-REPOSITORIO-1&theme=github_dark)](https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO-1)
-[![Projeto 2](https://github-readme-stats.vercel.app/api/pin/?username=SEU-USUARIO&repo=NOME-DO-REPOSITORIO-2&theme=github_dark)](https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO-2)
+[![Projeto 1](https://github-readme-stats.vercel.app/api/pin/?username=diegosilva5054-netizen&repo=NOME-DO-REPOSITORIO-1&theme=github_dark)](https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO-1)
+[![Projeto 2](https://github-readme-stats.vercel.app/api/pin/?username=diegosilva5054-netizen&repo=NOME-DO-REPOSITORIO-2&theme=github_dark)](https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO-2)
 
 </div>
 
